@@ -31,6 +31,12 @@
 
 ## 🧑‍💻 Personal projects
 
+- 📁 **[Filevora](https://github.com/AlessandroCipolletti/Filevora)**<br>
+  Headless TypeScript SDK for the file lifecycle: resumable uploads, private storage, background derivatives, and short-lived delivery.
+
+- 🐘 **[Filevora-PHP](https://github.com/AlessandroCipolletti/Filevora-PHP)**<br>
+  PHP port of the same SDK — same ideas, worker queue, CLI, and MCP for coding agents.
+
 - 🛒 **[Kivro](https://github.com/AlessandroCipolletti/Kivro-v3)**<br>
   Marketplace where an OpenClaw user publishes a capability they already use.
 
