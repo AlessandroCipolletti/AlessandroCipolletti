@@ -31,6 +31,9 @@
 
 ## 🧑‍💻 Personal projects
 
+- 🎙️ **[FairPod](https://github.com/AlessandroCipolletti/FairPod)**<br>
+  Single-user studio for making a podcast episode in the browser: record, script, generate music and SFX, timeline, export, publish to YouTube.
+
 - 📁 **[Filevora](https://github.com/AlessandroCipolletti/Filevora)**<br>
   Headless TypeScript SDK for the file lifecycle: resumable uploads, private storage, background derivatives, and short-lived delivery.
 
