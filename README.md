@@ -34,6 +34,9 @@
 - 🎙️ **[VoraPod](https://github.com/AlessandroCipolletti/VoraPod)**<br>
   Single-user studio for making a podcast episode in the browser: record, script, generate music and SFX, timeline, export, publish to YouTube.
 
+- 🧊 **[Kubik](https://github.com/AlessandroCipolletti/Kubik)**<br>
+  3D Rubik’s cube in the browser that scrambles itself, then solves with real face turns — from 2×2 up to 8×8.
+
 - 📁 **[Filevora](https://github.com/AlessandroCipolletti/Filevora)**<br>
   Headless TypeScript SDK for the file lifecycle: resumable uploads, private storage, background derivatives, and short-lived delivery.
 
