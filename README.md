@@ -31,7 +31,7 @@
 
 ## 🧑‍💻 Personal projects
 
-- 🎙️ **[FairPod](https://github.com/AlessandroCipolletti/FairPod)**<br>
+- 🎙️ **[VoraPod](https://github.com/AlessandroCipolletti/VoraPod)**<br>
   Single-user studio for making a podcast episode in the browser: record, script, generate music and SFX, timeline, export, publish to YouTube.
 
 - 📁 **[Filevora](https://github.com/AlessandroCipolletti/Filevora)**<br>
