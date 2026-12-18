@@ -40,6 +40,15 @@
 - 📁 **[Filevora](https://github.com/AlessandroCipolletti/Filevora)**<br>
   Headless TypeScript SDK for the file lifecycle: resumable uploads, private storage, background derivatives, and short-lived delivery.
 
+- 🔐 **[AuthVora](https://github.com/AlessandroCipolletti/AuthVora)**<br>
+  Headless TypeScript SDK for identity and tenancy: users, sessions, login methods, and tenants in the host database.
+
+- 💳 **[Payvora](https://github.com/AlessandroCipolletti/Payvora)**<br>
+  Headless TypeScript SDK for plans, credits, and Stripe Checkout. The host keeps its database and users.
+
+- ✨ **[GenVora](https://github.com/AlessandroCipolletti/GenVora)**<br>
+  Headless TypeScript SDK for Fal.ai, ElevenLabs, and other model providers: registry, webhooks, and generation logs.
+
 - 🐘 **[Filevora-PHP](https://github.com/AlessandroCipolletti/Filevora-PHP)**<br>
   PHP port of the same SDK — same ideas, worker queue, CLI, and MCP for coding agents.
 
