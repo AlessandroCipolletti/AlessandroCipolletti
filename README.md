@@ -31,17 +31,20 @@
 
 ## 🧑‍💻 Personal projects
 
-- 📁 **[Filevora](https://github.com/AlessandroCipolletti/Filevora)**<br>
+- 📁 **[FileVora](https://github.com/AlessandroCipolletti/Filevora)**<br>
   Headless TypeScript SDK for the file lifecycle: resumable uploads, private storage, background derivatives, and short-lived delivery.
 
 - 🔐 **[AuthVora](https://github.com/AlessandroCipolletti/AuthVora)**<br>
   Headless TypeScript SDK for identity and tenancy: users, sessions, login methods, and tenants in the host database.
 
-- 💳 **[Payvora](https://github.com/AlessandroCipolletti/Payvora)**<br>
+- 💳 **[PayVora](https://github.com/AlessandroCipolletti/Payvora)**<br>
   Headless TypeScript SDK for plans, credits, and Stripe Checkout. The host keeps its database and users.
 
 - ✨ **[GenVora](https://github.com/AlessandroCipolletti/GenVora)**<br>
   Headless TypeScript SDK for Fal.ai, ElevenLabs, and other model providers: registry, webhooks, and generation logs.
+
+- 🔔 **[NotiVora](https://github.com/AlessandroCipolletti/NotiVora)**<br>
+  Headless TypeScript SDK for notifications: in-app inbox, email, SMS, chat channels, preferences, and routing in the host database.
 
 - 🎙️ **[VoraPod](https://github.com/AlessandroCipolletti/VoraPod)**<br>
   Single-user studio for making a podcast episode in the browser: record, script, generate music and SFX, timeline, export, publish to YouTube.
@@ -49,7 +52,7 @@
 - 🧊 **[Kubik](https://github.com/AlessandroCipolletti/Kubik)**<br>
   3D Rubik’s cube in the browser that scrambles itself, then solves with real face turns — from 2×2 up to 8×8.
 
-- 🐘 **[Filevora-PHP](https://github.com/AlessandroCipolletti/Filevora-PHP)**<br>
+- 🐘 **[FileVora-PHP](https://github.com/AlessandroCipolletti/Filevora-PHP)**<br>
   PHP port of the same SDK — same ideas, worker queue, CLI, and MCP for coding agents.
 
 - 🛒 **[Kivro](https://github.com/AlessandroCipolletti/Kivro-v3)**<br>
